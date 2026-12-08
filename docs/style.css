@@ -14,11 +14,31 @@
   --today: #e5383b;
   --on-today: #ffffff;
   --today-fg: #d62f32;
-  color-scheme: light dark;
+  color-scheme: light;
+}
+
+/* 다크 테마: 버튼으로 고르거나(data-theme="dark"), 자동일 때 시스템이 다크면 적용 */
+:root[data-theme="dark"] {
+  --bg: #111113;
+  --fg: #ececf0;
+  --muted: #9a9aa5;
+  --line: #26262b;
+  --soft: #1c1c20;
+  --accent: #ececf0;
+  --on-accent: #111113;
+  --univ: #7ea2ff;
+  --ce: #4cc796;
+  --job: #f09a5a;
+  --warn-bg: #2b2210;
+  --warn-fg: #f0c066;
+  --today: #ff5a5f;
+  --on-today: #1a0607;
+  --today-fg: #ff7377;
+  color-scheme: dark;
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg: #111113;
     --fg: #ececf0;
     --muted: #9a9aa5;
@@ -34,6 +54,7 @@
     --today: #ff5a5f;
     --on-today: #1a0607;
     --today-fg: #ff7377;
+    color-scheme: dark;
   }
 }
 
@@ -60,9 +81,28 @@ a { color: inherit; }
 
 /* 헤더 */
 .top { padding-top: max(20px, env(safe-area-inset-top)); }
-.top .wrap { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.top-right { display: flex; align-items: center; justify-content: flex-end; gap: 8px; flex-wrap: wrap; min-width: 0; }
+.theme-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 28px;
+  padding: 0 9px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+  -webkit-tap-highlight-color: transparent;
+}
+.theme-btn svg { width: 14px; height: 14px; }
+@media (hover: hover) { .theme-btn:hover { color: var(--fg); border-color: var(--muted); } }
 .top h1 { margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -0.02em; }
-.updated { margin: 0; font-size: 13px; color: var(--muted); }
+.updated { margin: 0; font-size: 13px; color: var(--muted); text-align: right; }
 .updated.stale { color: var(--warn-fg); }
 
 /* 검색 + 필터 (스크롤해도 위에 고정) */

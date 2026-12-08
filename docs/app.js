@@ -232,6 +232,40 @@
     }
   });
 
+  // ---- 화면 모드: 자동(시스템 설정) → 라이트 → 다크 ----
+  // 첫 화면 깜빡임을 막으려고 저장된 값은 index.html <head>에서 먼저 적용한다.
+  const THEMES = {
+    auto: { label: "자동", icon: '<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/>' },
+    light: { label: "라이트", icon: '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/>' },
+    dark: { label: "다크", icon: '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>' },
+  };
+  const ORDER = ["auto", "light", "dark"];
+  const themeBtn = $("#theme");
+  const themeMetas = [...document.querySelectorAll('meta[name="theme-color"]')].map((m) => [m, m.content, m.media]);
+  let theme = read("theme", "auto");
+  if (!(theme in THEMES)) theme = "auto";
+
+  function applyTheme() {
+    const root = document.documentElement;
+    if (theme === "auto") delete root.dataset.theme;
+    else root.dataset.theme = theme;
+    // 주소창 색도 맞춘다
+    for (const [m, content, media] of themeMetas) {
+      if (theme === "auto") { m.content = content; m.media = media; }
+      else { m.content = theme === "dark" ? "#111113" : "#ffffff"; m.removeAttribute("media"); }
+    }
+    const t = THEMES[theme];
+    themeBtn.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">${t.icon}</svg><span>${t.label}</span>`;
+    themeBtn.setAttribute("aria-label", `화면 모드: ${t.label}. 누르면 바뀝니다`);
+    themeBtn.title = "화면 모드 바꾸기 (자동 → 라이트 → 다크)";
+  }
+  themeBtn.addEventListener("click", () => {
+    theme = ORDER[(ORDER.indexOf(theme) + 1) % ORDER.length];
+    write("theme", theme);
+    applyTheme();
+  });
+  applyTheme();
+
   // 날짜 헤더가 검색/필터 영역 바로 아래에 붙도록 그 높이를 CSS 변수로 넘긴다.
   const controls = $(".controls");
   const setStick = () => document.documentElement.style.setProperty("--stick", `${controls.offsetHeight}px`);

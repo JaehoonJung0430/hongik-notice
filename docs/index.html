@@ -15,6 +15,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="홍익 공지">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="style.css">
 <script src="app.js" defer></script>
 </head>
@@ -22,7 +23,10 @@
 <header class="top">
   <div class="wrap">
     <h1>홍익 공지</h1>
-    <p class="updated" id="updated"></p>
+    <div class="top-right">
+      <p class="updated" id="updated"></p>
+      <button type="button" id="theme" class="theme-btn"></button>
+    </div>
   </div>
 </header>
 
