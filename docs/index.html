@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>홍익 공지</title>
+<meta name="description" content="홍익대학교 전체 공지와 컴퓨터공학과 공지를 한곳에서 확인">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111113" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="홍익 공지">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>홍익 공지</h1>
+    <p class="updated" id="updated"></p>
+  </div>
+</header>
+
+<div class="controls">
+  <div class="wrap">
+    <input type="search" id="q" placeholder="제목 검색" autocomplete="off" enterkeyhint="search" aria-label="제목 검색">
+    <div class="chips" role="group" aria-label="출처">
+      <button type="button" class="chip" data-filter="all">전체<span class="n"></span></button>
+      <button type="button" class="chip" data-filter="univ">학교<span class="n"></span></button>
+      <button type="button" class="chip" data-filter="ce-dept">컴공<span class="n"></span></button>
+      <button type="button" class="chip" data-filter="ce-job">취업인턴<span class="n"></span></button>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div id="alerts"></div>
+  <div class="bar">
+    <span id="count"></span>
+    <label class="check" title="체크하면 세종캠퍼스 공지도 보여줍니다"><input type="checkbox" id="sejong"> 세종 포함</label>
+  </div>
+  <p id="status" class="status" role="status">불러오는 중…</p>
+  <div id="list"></div>
+</main>
+
+<footer class="wrap foot">
+  원본 ·
+  <a href="https://www.hongik.ac.kr/kr/newscenter/notice.do" target="_blank" rel="noopener">홍익대 공지사항</a> ·
+  <a href="https://wwwce.hongik.ac.kr/wwwce/0401.do" target="_blank" rel="noopener">컴공 학과공지</a> ·
+  <a href="https://wwwce.hongik.ac.kr/wwwce/0402.do" target="_blank" rel="noopener">컴공 취업인턴</a>
+</footer>
+<noscript><p class="wrap status">JavaScript를 켜야 공지를 볼 수 있습니다.</p></noscript>
+</body>
+</html>

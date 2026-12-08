@@ -1,0 +1,16 @@
+{
+  "name": "홍익 공지",
+  "short_name": "홍익 공지",
+  "description": "홍익대학교 전체 공지와 컴퓨터공학과 공지를 한곳에서 확인",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "lang": "ko",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
