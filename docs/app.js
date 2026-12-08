@@ -49,13 +49,13 @@
     return t.toISOString().slice(0, 10);
   }
 
+  // 날짜 헤더: { rel: "오늘"/"어제"/"", date: "12월 8일 (화)" }
   function dayLabel(iso, today) {
     const [y, m, d] = iso.split("-").map(Number);
     const wd = WEEK[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
-    const base = `${m}월 ${d}일 (${wd})`;
-    if (iso === today) return `오늘 · ${base}`;
-    if (iso === shiftDay(today, -1)) return `어제 · ${base}`;
-    return y === Number(today.slice(0, 4)) ? base : `${y}년 ${base}`;
+    const date = `${y === Number(today.slice(0, 4)) ? "" : `${y}년 `}${m}월 ${d}일 (${wd})`;
+    const rel = iso === today ? "오늘" : iso === shiftDay(today, -1) ? "어제" : "";
+    return { rel, date };
   }
 
   function formatStamp(isoStamp) {
@@ -99,7 +99,7 @@
     els.sejong.checked = state.showSejong;
   }
 
-  function renderItem(n) {
+  function renderItem(n, isToday) {
     const li = el("li", n.pinned ? "item pinned" : "item");
     const a = el("a");
     a.href = n.url;
@@ -109,6 +109,7 @@
     meta.append(el("span", `src ${n.source}`, LABELS[n.source] || n.source));
     if (n.category) { meta.append(el("span", "dot")); meta.append(el("span", "cat", n.category)); }
     if (n.views != null) { meta.append(el("span", "dot")); meta.append(el("span", "views", `조회 ${n.views.toLocaleString("ko-KR")}`)); }
+    if (isToday) meta.prepend(el("span", "new", "NEW"));
     if (n.pinned) meta.append(el("span", "pin", "고정"));
     a.append(meta, el("span", "title", n.title));
     li.append(a);
@@ -123,26 +124,35 @@
 
     els.list.replaceChildren();
     els.bar.hidden = !state.notices.length;
-    els.count.textContent = `${shown.length.toLocaleString("ko-KR")}개`;
+    const today = kstToday();
+    const todayCount = shown.filter((n) => n.date === today).length;
+    els.count.replaceChildren(`${shown.length.toLocaleString("ko-KR")}개`);
+    if (todayCount) els.count.append(" · ", el("b", "today-count", `오늘 ${todayCount}개`));
     if (!state.notices.length) return showStatus("아직 수집된 공지가 없습니다.");
     if (!shown.length) return showStatus(terms.length ? `‘${state.q.trim()}’ 검색 결과가 없습니다.` : "표시할 공지가 없습니다.");
     els.status.hidden = true;
 
     // 이미 작성일 최신순으로 정렬되어 있다. 고정 공지도 같은 순서에 둔다.
-    const today = kstToday();
-    const frag = document.createDocumentFragment();
-    let ul = null;
-    let lastDate = null;
+    const groups = [];
     for (const n of shown) {
-      if (n.date !== lastDate) {
-        const sec = el("section", "day");
-        sec.append(el("h2", null, dayLabel(n.date, today)));
-        ul = el("ul");
-        sec.append(ul);
-        frag.append(sec);
-        lastDate = n.date;
-      }
-      ul.append(renderItem(n));
+      const last = groups[groups.length - 1];
+      if (last && last.date === n.date) last.items.push(n);
+      else groups.push({ date: n.date, items: [n] });
+    }
+    const frag = document.createDocumentFragment();
+    for (const g of groups) {
+      const isToday = g.date === today;
+      const { rel, date } = dayLabel(g.date, today);
+      const sec = el("section", isToday ? "day today" : "day");
+      const h2 = el("h2");
+      const label = el("span", "label");
+      if (rel) label.append(el("strong", "rel", rel));
+      label.append(el("span", "date", date));
+      h2.append(label, el("span", "cnt", `${g.items.length}개`));
+      const ul = el("ul");
+      for (const n of g.items) ul.append(renderItem(n, isToday));
+      sec.append(h2, ul);
+      frag.append(sec);
     }
     els.list.append(frag);
   }
@@ -221,6 +231,12 @@
       render();
     }
   });
+
+  // 날짜 헤더가 검색/필터 영역 바로 아래에 붙도록 그 높이를 CSS 변수로 넘긴다.
+  const controls = $(".controls");
+  const setStick = () => document.documentElement.style.setProperty("--stick", `${controls.offsetHeight}px`);
+  if ("ResizeObserver" in window) new ResizeObserver(setStick).observe(controls);
+  setStick();
 
   renderChips([]);
   load();

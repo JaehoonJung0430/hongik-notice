@@ -11,6 +11,9 @@
   --job: #c2560b;
   --warn-bg: #fff6e5;
   --warn-fg: #8a5200;
+  --today: #e5383b;
+  --on-today: #ffffff;
+  --today-fg: #d62f32;
   color-scheme: light dark;
 }
 
@@ -28,6 +31,9 @@
     --job: #f09a5a;
     --warn-bg: #2b2210;
     --warn-fg: #f0c066;
+    --today: #ff5a5f;
+    --on-today: #1a0607;
+    --today-fg: #ff7377;
   }
 }
 
@@ -63,7 +69,7 @@ a { color: inherit; }
 .controls {
   position: sticky;
   top: 0;
-  z-index: 1;
+  z-index: 2;
   background: var(--bg);
   padding: 12px 0 10px;
   border-bottom: 1px solid var(--line);
@@ -134,14 +140,45 @@ a { color: inherit; }
 .check input { width: 14px; height: 14px; margin: 0; accent-color: var(--accent); }
 
 /* 목록 */
+.day { margin-top: 14px; }
 .day h2 {
+  position: sticky;
+  top: var(--stick, 0px);
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
   margin: 0;
-  padding: 16px 0 4px;
-  font-size: 13px;
+  padding: 7px 12px;
+  border-radius: 8px;
+  background: var(--soft);
+  font-size: 14px;
   font-weight: 600;
-  color: var(--muted);
+  color: var(--fg);
 }
-.day ul { list-style: none; margin: 0; padding: 0; }
+/* 스크롤 중 헤더 뒤로 글이 비치지 않게 위쪽 틈을 배경색으로 채운다 */
+.day h2::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 6px; background: var(--bg); }
+.day h2 .label { display: flex; align-items: baseline; gap: 6px; }
+.day h2 .rel { font-weight: 700; }
+.day h2 .date { font-weight: 600; }
+.day h2 .rel + .date { font-weight: 500; color: var(--muted); font-size: 13px; }
+.day h2 .cnt { font-size: 12px; font-weight: 500; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+.day.today h2 { background: var(--today); color: var(--on-today); }
+.day.today h2 .date, .day.today h2 .cnt { color: inherit; opacity: 0.85; }
+.new {
+  padding: 0 5px;
+  border-radius: 4px;
+  background: var(--today);
+  color: var(--on-today);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 16px;
+}
+.today-count { color: var(--today-fg); font-weight: 600; }
+.day ul { list-style: none; margin: 0; padding: 0 2px; }
 
 .item a {
   display: block;
