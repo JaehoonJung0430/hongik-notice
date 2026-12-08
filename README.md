@@ -20,6 +20,25 @@
 - 오늘 올라온 글은 빨간 날짜 헤더와 `NEW` 표시, 날짜 헤더는 스크롤 시 상단에 고정
 - 홈 화면에 추가 가능
 
+## 디스코드 알림
+
+수집할 때 새 글이 있으면 디스코드 채널에 올린다. 웹훅 방식이라 봇 서버가 필요 없다.
+
+- 지난 수집 이후 새로 생긴 글만 보낸다. 세종캠퍼스 공지는 화면과 마찬가지로 빼고, 3일보다 오래된 글은 다시 나타나도 보내지 않는다.
+- 데이터 커밋이 성공한 뒤에만 보내므로 같은 글이 두 번 가지 않는다.
+- 한 번에 최대 30개까지 보낸다. 오래 멈췄다가 재개될 때 알림이 쏟아지는 것을 막기 위해서다.
+
+설정:
+
+1. 디스코드 채널 **설정(톱니) → 연동 → 웹후크 → 새 웹후크** → **웹후크 URL 복사**
+2. 저장소 **Settings → Secrets and variables → Actions → New repository secret**
+   이름 `DISCORD_WEBHOOK_URL`, 값은 복사한 URL. 터미널에서는 `gh secret set DISCORD_WEBHOOK_URL -R <아이디>/hongik-notice`
+3. **Actions → Update notices → Run workflow**에서 `디스코드 연결 테스트` 체크 후 실행하면 최근 공지 3개가 올라온다.
+
+Secret이 없으면 알림 단계는 아무것도 하지 않고 넘어간다. 웹훅 주소는 비밀번호처럼 다룬다. 주소만 알면 누구나 그 채널에 글을 쓸 수 있다.
+
+로컬에서 확인: `python -m scraper.notify 이전.json docs/data/notices.json --dry-run`
+
 ## 구조
 
 ```
@@ -28,6 +47,7 @@ scraper/
   hongik.py   게시판 주소, 요청, HTML 파싱
   store.py    출처별 교체, 실패 시 보존, 검증, 저장
   main.py     실행 진입점
+  notify.py   새 글을 디스코드 웹훅으로 전송
 docs/         GitHub Pages로 배포되는 정적 사이트
   index.html, style.css, app.js, manifest.webmanifest, 아이콘
   data/notices.json
@@ -72,7 +92,7 @@ python3 -m http.server -d docs 8000    # http://localhost:8000
 
 | 계기 | 하는 일 |
 |---|---|
-| 매일 00:07·04:07·09:07 UTC (= 09:07·13:07·18:07 KST) | 테스트 → 수집 → 검증 → 바뀌었으면 커밋 → 배포 |
+| 매일 00:07·04:07·09:07 UTC (= 09:07·13:07·18:07 KST) | 테스트 → 수집 → 검증 → 바뀌었으면 커밋 → 디스코드 알림 → 배포 |
 | Actions 탭에서 수동 실행 | 위와 같음 |
 | `docs/` 또는 워크플로 파일을 고쳐서 main에 push | 수집 없이 배포만 |
 

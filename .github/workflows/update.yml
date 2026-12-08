@@ -6,6 +6,11 @@ on:
     # 정각(:00)은 실행이 몰려 크게 지연되거나 건너뛰는 일이 있어 7분으로 잡았다.
     - cron: "7 0,4,9 * * *"
   workflow_dispatch: # Actions 탭에서 수동 실행
+    inputs:
+      discord_test:
+        description: "디스코드 연결 테스트 메시지 보내기 (최근 공지 3개)"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ["docs/**", ".github/workflows/update.yml"] # 화면을 고치면 바로 다시 배포
@@ -43,6 +48,10 @@ jobs:
         if: github.event_name != 'push'
         run: python -m pytest -q
 
+      - name: Snapshot previous data
+        if: github.event_name != 'push'
+        run: cp docs/data/notices.json "$RUNNER_TEMP/old.json"
+
       - name: Scrape
         id: scrape
         if: github.event_name != 'push'
@@ -67,6 +76,19 @@ jobs:
           git commit -m "Update notices $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
           git push
 
+      # 커밋까지 성공한 뒤에만 알린다. 커밋이 실패하면 다음 실행에서 다시 새 글로 잡힌다.
+      - name: Notify Discord
+        id: notify
+        if: github.event_name != 'push'
+        continue-on-error: true
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          python -m scraper.notify "$RUNNER_TEMP/old.json" docs/data/notices.json
+          if [ "${{ inputs.discord_test }}" = "true" ]; then
+            python -m scraper.notify --test
+          fi
+
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
@@ -74,8 +96,13 @@ jobs:
       - id: deploy
         uses: actions/deploy-pages@v5
 
-      - name: Report scrape failure
-        if: steps.scrape.outcome == 'failure'
+      - name: Report failure
+        if: steps.scrape.outcome == 'failure' || steps.notify.outcome == 'failure'
         run: |
-          echo "::error::모든 출처 수집에 실패했습니다. 기존 데이터로 배포했습니다."
+          if [ "${{ steps.scrape.outcome }}" = "failure" ]; then
+            echo "::error::모든 출처 수집에 실패했습니다. 기존 데이터로 배포했습니다."
+          fi
+          if [ "${{ steps.notify.outcome }}" = "failure" ]; then
+            echo "::error::디스코드 알림 전송에 실패했습니다. 웹훅 주소(Secret)를 확인하세요."
+          fi
           exit 1
