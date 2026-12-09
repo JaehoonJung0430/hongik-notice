@@ -31,9 +31,8 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    outputs:
+      uploaded: ${{ steps.uploaded.outputs.ok }}
     steps:
       - uses: actions/checkout@v7
 
@@ -96,8 +95,8 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: docs
-      - id: deploy
-        uses: actions/deploy-pages@v5
+      - id: uploaded
+        run: echo "ok=true" >> "$GITHUB_OUTPUT"
 
       - name: Report failure
         if: steps.scrape.outcome == 'failure' || steps.notify.outcome == 'failure'
@@ -109,3 +108,24 @@ jobs:
             echo "::error::디스코드 알림 전송에 실패했습니다. 웹훅 주소(Secret)를 확인하세요."
           fi
           exit 1
+
+  # 배포는 별도 job으로 분리한다 (GitHub 공식 예제 방식).
+  # 같은 job에서 업로드 직후 배포하면 가끔 "No artifacts named github-pages"로 실패했다.
+  deploy:
+    needs: update
+    # 수집/알림이 실패해 update가 실패로 끝나도, 업로드까지 됐으면 배포한다.
+    if: ${{ !cancelled() && needs.update.outputs.uploaded == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url || steps.retry.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 20
+      - id: retry
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v5
