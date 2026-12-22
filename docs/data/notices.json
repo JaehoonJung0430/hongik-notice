@@ -1,17 +1,17 @@
 {
- "updated_at": "2026-12-23T01:40:38+09:00",
+ "updated_at": "2026-12-23T02:07:42+09:00",
  "sources": {
   "univ": {
    "label": "학교",
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do",
    "count": 100,
-   "updated_at": "2026-12-23T01:40:38+09:00"
+   "updated_at": "2026-12-23T02:07:42+09:00"
   },
   "ce-dept": {
    "label": "컴공",
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do",
    "count": 100,
-   "updated_at": "2026-12-23T01:40:38+09:00"
+   "updated_at": "2026-12-23T02:07:42+09:00"
   },
   "ce-job": {
    "label": "취업인턴",
@@ -30,7 +30,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161882",
    "category": "일반",
    "pinned": false,
-   "views": 391
+   "views": 426
   },
   {
    "id": "univ:161881",
@@ -41,7 +41,7 @@
    "url": "https://www.hongik.ac.kr/kr/education/notice-grad.do?mode=view&articleNo=161881",
    "category": "기타",
    "pinned": false,
-   "views": 592
+   "views": 614
   },
   {
    "id": "univ:161878",
@@ -52,7 +52,7 @@
    "url": "https://www.hongik.ac.kr/kr/education/notice-grad.do?mode=view&articleNo=161878",
    "category": "입시",
    "pinned": false,
-   "views": 537
+   "views": 551
   },
   {
    "id": "univ:161858",
@@ -63,7 +63,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161858",
    "category": "취창업",
    "pinned": false,
-   "views": 582
+   "views": 593
   },
   {
    "id": "univ:161845",
@@ -74,7 +74,7 @@
    "url": "https://www.hongik.ac.kr/kr/education/notice-undergrad.do?mode=view&articleNo=161845",
    "category": "학사",
    "pinned": false,
-   "views": 89
+   "views": 96
   },
   {
    "id": "univ:161844",
@@ -85,7 +85,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161844",
    "category": "채용/모집",
    "pinned": false,
-   "views": 523
+   "views": 533
   },
   {
    "id": "univ:161836",
@@ -96,7 +96,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161836",
    "category": "일반",
    "pinned": false,
-   "views": 371
+   "views": 373
   },
   {
    "id": "univ:161835",
@@ -107,7 +107,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161835",
    "category": "일반",
    "pinned": false,
-   "views": 344
+   "views": 347
   },
   {
    "id": "univ:161834",
@@ -118,7 +118,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161834",
    "category": "학사",
    "pinned": false,
-   "views": 375
+   "views": 377
   },
   {
    "id": "univ:161824",
@@ -129,7 +129,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161824",
    "category": "입찰",
    "pinned": false,
-   "views": 618
+   "views": 619
   },
   {
    "id": "univ:161823",
@@ -140,7 +140,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161823",
    "category": "입찰",
    "pinned": false,
-   "views": 534
+   "views": 536
   },
   {
    "id": "univ:161817",
@@ -151,7 +151,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161817",
    "category": "세종캠퍼스",
    "pinned": false,
-   "views": 730
+   "views": 732
   },
   {
    "id": "univ:161816",
@@ -162,7 +162,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161816",
    "category": "입찰",
    "pinned": false,
-   "views": 487
+   "views": 489
   },
   {
    "id": "univ:161815",
@@ -173,7 +173,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161815",
    "category": "입찰",
    "pinned": false,
-   "views": 474
+   "views": 475
   },
   {
    "id": "univ:161814",
@@ -184,7 +184,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161814",
    "category": "입찰",
    "pinned": false,
-   "views": 280
+   "views": 281
   },
   {
    "id": "univ:161810",
@@ -195,7 +195,7 @@
    "url": "https://www.hongik.ac.kr/kr/education/notice-grad.do?mode=view&articleNo=161810",
    "category": "장학",
    "pinned": false,
-   "views": 763
+   "views": 773
   },
   {
    "id": "univ:161808",
@@ -206,7 +206,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161808",
    "category": "장학",
    "pinned": false,
-   "views": 598
+   "views": 599
   },
   {
    "id": "univ:161807",
@@ -217,7 +217,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161807",
    "category": "학사",
    "pinned": false,
-   "views": 412
+   "views": 413
   },
   {
    "id": "univ:161804",
@@ -228,7 +228,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161804",
    "category": "장학",
    "pinned": false,
-   "views": 1616
+   "views": 1618
   },
   {
    "id": "univ:161798",
@@ -239,7 +239,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161798",
    "category": "일반",
    "pinned": false,
-   "views": 535
+   "views": 536
   },
   {
    "id": "univ:161792",
@@ -250,7 +250,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161792",
    "category": "학생활동",
    "pinned": false,
-   "views": 1249
+   "views": 1251
   },
   {
    "id": "univ:161791",
@@ -261,7 +261,7 @@
    "url": "https://www.hongik.ac.kr/kr/education/notice-grad.do?mode=view&articleNo=161791",
    "category": "졸업",
    "pinned": false,
-   "views": 514
+   "views": 515
   },
   {
    "id": "univ:161779",
@@ -272,7 +272,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161779",
    "category": "취창업",
    "pinned": false,
-   "views": 999
+   "views": 1002
   },
   {
    "id": "univ:161775",
@@ -283,7 +283,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161775",
    "category": "세종캠퍼스",
    "pinned": false,
-   "views": 1754
+   "views": 1757
   },
   {
    "id": "univ:161773",
@@ -294,7 +294,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161773",
    "category": "학사",
    "pinned": false,
-   "views": 873
+   "views": 876
   },
   {
    "id": "univ:161734",
@@ -305,7 +305,7 @@
    "url": "https://www.hongik.ac.kr/kr/education/notice-undergrad.do?mode=view&articleNo=161734",
    "category": "학사",
    "pinned": false,
-   "views": 1824
+   "views": 1826
   },
   {
    "id": "univ:161728",
@@ -316,7 +316,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161728",
    "category": "세종캠퍼스",
    "pinned": false,
-   "views": 1698
+   "views": 1699
   },
   {
    "id": "univ:161714",
@@ -327,7 +327,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161714",
    "category": "교수학습지원",
    "pinned": false,
-   "views": 2454
+   "views": 2457
   },
   {
    "id": "univ:161678",
@@ -338,7 +338,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161678",
    "category": "세종캠퍼스",
    "pinned": false,
-   "views": 1870
+   "views": 1873
   },
   {
    "id": "univ:161677",
@@ -349,7 +349,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161677",
    "category": "입찰",
    "pinned": false,
-   "views": 1430
+   "views": 1431
   },
   {
    "id": "univ:161673",
@@ -371,7 +371,7 @@
    "url": "https://www.hongik.ac.kr/kr/education/notice-grad.do?mode=view&articleNo=161668",
    "category": "학적",
    "pinned": false,
-   "views": 1505
+   "views": 1506
   },
   {
    "id": "univ:161667",
@@ -382,7 +382,7 @@
    "url": "https://www.hongik.ac.kr/kr/education/notice-grad.do?mode=view&articleNo=161667",
    "category": "학적",
    "pinned": false,
-   "views": 1955
+   "views": 1961
   },
   {
    "id": "univ:161665",
@@ -393,7 +393,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161665",
    "category": "대학교육혁신사업단",
    "pinned": false,
-   "views": 1405
+   "views": 1407
   },
   {
    "id": "univ:161657",
@@ -404,7 +404,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161657",
    "category": "일반",
    "pinned": false,
-   "views": 543
+   "views": 544
   },
   {
    "id": "univ:161631",
@@ -415,7 +415,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161631",
    "category": "일반",
    "pinned": false,
-   "views": 728
+   "views": 730
   },
   {
    "id": "univ:161616",
@@ -426,7 +426,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161616",
    "category": "입찰",
    "pinned": false,
-   "views": 890
+   "views": 891
   },
   {
    "id": "univ:161610",
@@ -437,7 +437,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161610",
    "category": "채용/모집",
    "pinned": false,
-   "views": 2549
+   "views": 2555
   },
   {
    "id": "univ:161600",
@@ -448,7 +448,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161600",
    "category": "학생활동",
    "pinned": false,
-   "views": 1937
+   "views": 1941
   },
   {
    "id": "univ:161592",
@@ -459,7 +459,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161592",
    "category": "장학",
    "pinned": false,
-   "views": 2732
+   "views": 2735
   },
   {
    "id": "univ:161589",
@@ -470,7 +470,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161589",
    "category": "일반",
    "pinned": false,
-   "views": 1368
+   "views": 1369
   },
   {
    "id": "univ:161587",
@@ -481,7 +481,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161587",
    "category": "일반",
    "pinned": false,
-   "views": 1206
+   "views": 1207
   },
   {
    "id": "univ:161586",
@@ -492,7 +492,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161586",
    "category": "세종캠퍼스",
    "pinned": false,
-   "views": 1218
+   "views": 1221
   },
   {
    "id": "ce-job:161582",
@@ -514,7 +514,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161580",
    "category": "대학교육혁신사업단",
    "pinned": false,
-   "views": 1222
+   "views": 1225
   },
   {
    "id": "ce-job:161556",
@@ -558,7 +558,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161545",
    "category": "일반",
    "pinned": false,
-   "views": 1670
+   "views": 1671
   },
   {
    "id": "univ:161528",
@@ -580,7 +580,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161516",
    "category": "취창업",
    "pinned": false,
-   "views": 1918
+   "views": 1925
   },
   {
    "id": "univ:161514",
@@ -591,7 +591,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161514",
    "category": "장학",
    "pinned": false,
-   "views": 1882
+   "views": 1883
   },
   {
    "id": "univ:161508",
@@ -602,7 +602,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161508",
    "category": "학사",
    "pinned": false,
-   "views": 1262
+   "views": 1263
   },
   {
    "id": "univ:161505",
@@ -624,7 +624,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161488",
    "category": "일반",
    "pinned": false,
-   "views": 2359
+   "views": 2360
   },
   {
    "id": "univ:161487",
@@ -635,7 +635,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161487",
    "category": "일반",
    "pinned": false,
-   "views": 1774
+   "views": 1775
   },
   {
    "id": "univ:161486",
@@ -646,7 +646,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161486",
    "category": "일반",
    "pinned": false,
-   "views": 1906
+   "views": 1907
   },
   {
    "id": "univ:161476",
@@ -679,7 +679,7 @@
    "url": "https://www.hongik.ac.kr/kr/education/notice-grad.do?mode=view&articleNo=161417",
    "category": "졸업",
    "pinned": false,
-   "views": 2427
+   "views": 2428
   },
   {
    "id": "univ:161408",
@@ -690,7 +690,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161408",
    "category": "일반",
    "pinned": false,
-   "views": 1539
+   "views": 1540
   },
   {
    "id": "univ:161396",
@@ -701,7 +701,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161396",
    "category": "세종캠퍼스",
    "pinned": false,
-   "views": 1935
+   "views": 1936
   },
   {
    "id": "univ:161382",
@@ -734,7 +734,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161338",
    "category": "학생활동",
    "pinned": false,
-   "views": 1689
+   "views": 1690
   },
   {
    "id": "univ:161316",
@@ -789,7 +789,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161275",
    "category": "일반",
    "pinned": false,
-   "views": 1624
+   "views": 1625
   },
   {
    "id": "univ:161265",
@@ -800,7 +800,7 @@
    "url": "https://www.hongik.ac.kr/kr/education/notice-grad.do?mode=view&articleNo=161265",
    "category": "졸업",
    "pinned": false,
-   "views": 4647
+   "views": 4652
   },
   {
    "id": "univ:161252",
@@ -811,7 +811,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161252",
    "category": "일반",
    "pinned": false,
-   "views": 2552
+   "views": 2553
   },
   {
    "id": "univ:161220",
@@ -844,7 +844,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161207",
    "category": "학생활동",
    "pinned": false,
-   "views": 1959
+   "views": 1960
   },
   {
    "id": "univ:161199",
@@ -888,7 +888,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161184",
    "category": "교수학습지원",
    "pinned": false,
-   "views": 3121
+   "views": 3123
   },
   {
    "id": "univ:161148",
@@ -921,7 +921,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161092",
    "category": "장학",
    "pinned": false,
-   "views": 2830
+   "views": 2831
   },
   {
    "id": "univ:161084",
@@ -932,7 +932,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161084",
    "category": "학사",
    "pinned": false,
-   "views": 1394
+   "views": 1396
   },
   {
    "id": "ce-job:161078",
@@ -976,7 +976,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161072",
    "category": "학생활동",
    "pinned": false,
-   "views": 1241
+   "views": 1242
   },
   {
    "id": "univ:161071",
@@ -1009,7 +1009,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161043",
    "category": "세종캠퍼스",
    "pinned": false,
-   "views": 2465
+   "views": 2469
   },
   {
    "id": "univ:161028",
@@ -1020,7 +1020,7 @@
    "url": "https://www.hongik.ac.kr/kr/education/notice-grad.do?mode=view&articleNo=161028",
    "category": "졸업",
    "pinned": false,
-   "views": 2320
+   "views": 2321
   },
   {
    "id": "univ:161022",
@@ -1031,7 +1031,7 @@
    "url": "https://www.hongik.ac.kr/kr/education/notice-undergrad.do?mode=view&articleNo=161022",
    "category": "학사",
    "pinned": false,
-   "views": 1411
+   "views": 1413
   },
   {
    "id": "univ:161019",
@@ -1042,7 +1042,7 @@
    "url": "https://www.hongik.ac.kr/kr/education/notice-undergrad.do?mode=view&articleNo=161019",
    "category": "학사",
    "pinned": false,
-   "views": 1511
+   "views": 1513
   },
   {
    "id": "ce-dept:161018",
@@ -1064,7 +1064,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=160984",
    "category": "취창업",
    "pinned": false,
-   "views": 1720
+   "views": 1725
   },
   {
    "id": "univ:160983",
@@ -1075,7 +1075,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=160983",
    "category": "취창업",
    "pinned": false,
-   "views": 1770
+   "views": 1774
   },
   {
    "id": "univ:160933",
@@ -1086,7 +1086,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=160933",
    "category": "장학",
    "pinned": false,
-   "views": 2477
+   "views": 2479
   },
   {
    "id": "ce-job:160928",
@@ -1108,7 +1108,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=160911",
    "category": "일반",
    "pinned": false,
-   "views": 1036
+   "views": 1037
   },
   {
    "id": "univ:160910",
@@ -1119,7 +1119,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=160910",
    "category": "학사",
    "pinned": false,
-   "views": 7608
+   "views": 7612
   },
   {
    "id": "univ:160891",
@@ -1130,7 +1130,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=160891",
    "category": "학사",
    "pinned": false,
-   "views": 3477
+   "views": 3480
   },
   {
    "id": "univ:160880",
@@ -1152,7 +1152,7 @@
    "url": "https://www.hongik.ac.kr/kr/education/notice-undergrad.do?mode=view&articleNo=160877",
    "category": "세종캠퍼스",
    "pinned": false,
-   "views": 4555
+   "views": 4558
   },
   {
    "id": "ce-job:160847",
@@ -1185,7 +1185,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=160841",
    "category": "일반",
    "pinned": false,
-   "views": 1119
+   "views": 1123
   },
   {
    "id": "univ:160818",
@@ -1196,7 +1196,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=160818",
    "category": "세종캠퍼스",
    "pinned": false,
-   "views": 2402
+   "views": 2403
   },
   {
    "id": "univ:160789",
@@ -1207,7 +1207,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=160789",
    "category": "취창업",
    "pinned": false,
-   "views": 2613
+   "views": 2616
   },
   {
    "id": "univ:160780",
@@ -1218,7 +1218,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=160780",
    "category": "채용/모집",
    "pinned": false,
-   "views": 4542
+   "views": 4547
   },
   {
    "id": "univ:160765",
@@ -1229,7 +1229,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=160765",
    "category": "장학",
    "pinned": false,
-   "views": 2709
+   "views": 2710
   },
   {
    "id": "univ:160751",
@@ -1240,7 +1240,7 @@
    "url": "https://www.hongik.ac.kr/kr/education/notice-grad.do?mode=view&articleNo=160751",
    "category": "졸업",
    "pinned": false,
-   "views": 4820
+   "views": 4822
   },
   {
    "id": "univ:160738",
@@ -1251,7 +1251,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=160738",
    "category": "세종캠퍼스",
    "pinned": false,
-   "views": 2891
+   "views": 2892
   },
   {
    "id": "univ:160731",
@@ -1262,7 +1262,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=160731",
    "category": "학생활동",
    "pinned": false,
-   "views": 2542
+   "views": 2544
   },
   {
    "id": "univ:160709",
@@ -1273,7 +1273,7 @@
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=160709",
    "category": "장학",
    "pinned": false,
-   "views": 2769
+   "views": 2773
   },
   {
    "id": "ce-job:160078",
@@ -1515,7 +1515,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=159988",
    "category": null,
    "pinned": false,
-   "views": 1005
+   "views": 1006
   },
   {
    "id": "ce-dept:159965",
@@ -1537,7 +1537,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=159833",
    "category": null,
    "pinned": false,
-   "views": 1901
+   "views": 1902
   },
   {
    "id": "ce-dept:159828",
@@ -1581,7 +1581,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=157428",
    "category": null,
    "pinned": false,
-   "views": 1377
+   "views": 1378
   },
   {
    "id": "ce-dept:157427",
@@ -1592,7 +1592,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=157427",
    "category": null,
    "pinned": false,
-   "views": 1109
+   "views": 1110
   },
   {
    "id": "ce-dept:157363",
@@ -1603,7 +1603,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=157363",
    "category": null,
    "pinned": false,
-   "views": 6938
+   "views": 6939
   },
   {
    "id": "ce-dept:157043",
@@ -1625,7 +1625,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=156700",
    "category": null,
    "pinned": false,
-   "views": 1485
+   "views": 1487
   },
   {
    "id": "ce-dept:156148",
@@ -1636,7 +1636,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=156148",
    "category": null,
    "pinned": false,
-   "views": 1487
+   "views": 1488
   },
   {
    "id": "ce-dept:156108",
@@ -1647,7 +1647,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=156108",
    "category": null,
    "pinned": false,
-   "views": 1252
+   "views": 1253
   },
   {
    "id": "ce-dept:156106",
@@ -1680,7 +1680,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=155985",
    "category": null,
    "pinned": false,
-   "views": 1169
+   "views": 1170
   },
   {
    "id": "ce-job:155815",
@@ -1834,7 +1834,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=155597",
    "category": null,
    "pinned": false,
-   "views": 2644
+   "views": 2645
   },
   {
    "id": "ce-dept:155569",
@@ -1845,7 +1845,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=155569",
    "category": null,
    "pinned": false,
-   "views": 1535
+   "views": 1536
   },
   {
    "id": "ce-job:155469",
@@ -2120,7 +2120,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=154593",
    "category": null,
    "pinned": false,
-   "views": 1660
+   "views": 1661
   },
   {
    "id": "ce-job:154564",
@@ -2384,7 +2384,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=153851",
    "category": null,
    "pinned": false,
-   "views": 1742
+   "views": 1743
   },
   {
    "id": "ce-dept:153849",
@@ -2406,7 +2406,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=153848",
    "category": null,
    "pinned": false,
-   "views": 1342
+   "views": 1343
   },
   {
    "id": "ce-dept:153847",
@@ -2560,7 +2560,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=153375",
    "category": null,
    "pinned": false,
-   "views": 2001
+   "views": 2002
   },
   {
    "id": "ce-job:153364",
@@ -2615,7 +2615,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=152827",
    "category": null,
    "pinned": false,
-   "views": 1508
+   "views": 1509
   },
   {
    "id": "ce-dept:152645",
@@ -2659,7 +2659,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=152306",
    "category": null,
    "pinned": false,
-   "views": 1822
+   "views": 1823
   },
   {
    "id": "ce-dept:152192",
@@ -2681,7 +2681,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=152108",
    "category": null,
    "pinned": false,
-   "views": 3009
+   "views": 3010
   },
   {
    "id": "ce-dept:152008",
@@ -2846,7 +2846,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=149759",
    "category": null,
    "pinned": false,
-   "views": 1460
+   "views": 1461
   },
   {
    "id": "ce-dept:149720",
@@ -2890,7 +2890,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=149071",
    "category": null,
    "pinned": false,
-   "views": 2261
+   "views": 2262
   },
   {
    "id": "ce-dept:149070",
@@ -2901,7 +2901,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=149070",
    "category": null,
    "pinned": false,
-   "views": 3475
+   "views": 3476
   },
   {
    "id": "ce-dept:148975",
@@ -2978,7 +2978,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=146005",
    "category": null,
    "pinned": false,
-   "views": 1765
+   "views": 1766
   },
   {
    "id": "ce-dept:145692",
@@ -3044,7 +3044,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=145470",
    "category": null,
    "pinned": false,
-   "views": 1529
+   "views": 1530
   },
   {
    "id": "ce-dept:145377",
@@ -3055,7 +3055,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=145377",
    "category": null,
    "pinned": false,
-   "views": 3189
+   "views": 3190
   },
   {
    "id": "ce-dept:145344",
@@ -3066,7 +3066,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=145344",
    "category": null,
    "pinned": false,
-   "views": 7082
+   "views": 7085
   },
   {
    "id": "ce-dept:145221",
@@ -3077,7 +3077,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=145221",
    "category": null,
    "pinned": false,
-   "views": 2318
+   "views": 2319
   },
   {
    "id": "ce-dept:145036",
@@ -3121,7 +3121,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=144912",
    "category": null,
    "pinned": false,
-   "views": 1396
+   "views": 1397
   },
   {
    "id": "ce-dept:144911",
@@ -3132,7 +3132,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=144911",
    "category": null,
    "pinned": false,
-   "views": 1359
+   "views": 1361
   },
   {
    "id": "ce-dept:144830",
@@ -3143,7 +3143,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=144830",
    "category": null,
    "pinned": false,
-   "views": 1838
+   "views": 1839
   },
   {
    "id": "ce-dept:144829",
@@ -3154,7 +3154,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=144829",
    "category": null,
    "pinned": false,
-   "views": 2001
+   "views": 2002
   },
   {
    "id": "ce-dept:144828",
@@ -3165,7 +3165,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=144828",
    "category": null,
    "pinned": false,
-   "views": 1457
+   "views": 1458
   },
   {
    "id": "ce-dept:144635",
@@ -3187,7 +3187,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=144476",
    "category": null,
    "pinned": false,
-   "views": 1588
+   "views": 1589
   },
   {
    "id": "ce-dept:144290",
@@ -3198,7 +3198,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=144290",
    "category": null,
    "pinned": false,
-   "views": 1375
+   "views": 1376
   },
   {
    "id": "ce-dept:144222",
@@ -3209,7 +3209,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=144222",
    "category": null,
    "pinned": false,
-   "views": 1444
+   "views": 1445
   },
   {
    "id": "ce-dept:144213",
@@ -3275,7 +3275,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=143297",
    "category": null,
    "pinned": false,
-   "views": 1375
+   "views": 1376
   },
   {
    "id": "ce-dept:143199",
@@ -3308,7 +3308,7 @@
    "url": "https://wwwce.hongik.ac.kr/wwwce/0401.do?mode=view&articleNo=142923",
    "category": null,
    "pinned": false,
-   "views": 1362
+   "views": 1363
   },
   {
    "id": "ce-dept:142738",
